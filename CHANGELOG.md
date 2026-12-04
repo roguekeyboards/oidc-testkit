@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.7](https://github.com/roguekeyboards/oidc-testkit/compare/v1.0.6...v1.0.7) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/coreos/go-oidc/v3 to v3.22.0 ([#79](https://github.com/roguekeyboards/oidc-testkit/issues/79)) ([55e5e54](https://github.com/roguekeyboards/oidc-testkit/commit/55e5e546c3cd5e4e3b67f7a3ca062a1695a33a44))
+
 ## [1.0.6](https://github.com/roguekeyboards/oidc-testkit/compare/v1.0.5...v1.0.6) (2026-11-16)
 
 
